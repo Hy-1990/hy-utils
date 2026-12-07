@@ -1,7 +1,7 @@
 package com.bigdata.hy_tools.stu;
 
 import com.google.common.util.concurrent.*;
-import org.checkerframework.checker.nullness.qual.Nullable;
+import org.jspecify.annotations.Nullable;
 
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
